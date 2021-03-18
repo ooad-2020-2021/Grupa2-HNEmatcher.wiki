@@ -1,5 +1,7 @@
 Welcome to the Grupa2-HNEmatcher wiki!
 
+![](file:///C:/Users/XY/Desktop/OOAD/lg.png)
+
 Tema ovog projekta je servis za spajanje samaca isključivo sa
 njihovim idealnim partnerima, srodnim dušama po uzoru na Love Solutions
 iz epizode Matchmaker sezone 1 serije "How I met your mother".
