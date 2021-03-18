@@ -1,6 +1,6 @@
 Welcome to the Grupa2-HNEmatcher wiki!
 
-![](file:///C:/Users/XY/Desktop/OOAD/lg.png)
+![.](file:///C:/Users/XY/Desktop/OOAD/lg.png)
 
 Tema ovog projekta je servis za spajanje samaca isključivo sa
 njihovim idealnim partnerima, srodnim dušama po uzoru na Love Solutions
